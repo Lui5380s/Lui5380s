@@ -9,12 +9,21 @@ I love turning messy data into insights — and building cool things (usually ov
 
 ## 🔥 Projects I’m Excited About
 
-- **[BMW-InnovationLab/Image-GenAI-Module](https://github.com/BMW-InnovationLab/Image-GenAI-Module)**  
+- **BMW-InnovationLab/Image-GenAI-Module**  
   *(private for now, but ask me about it!)*  
   Exploring the creative frontiers of GenAI with images.
 
 - **[Lui5380s/Chatty](https://github.com/Lui5380s/Chatty)**  
   My official chatbot project—smart, snappy, and always learning.
+
+## 🎮 More Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[Wortraten-Spiel](https://github.com/Lui5380s/Wortraten-Spiel)** · [▶ Play it](https://lui5380s.github.io/Wortraten-Spiel/) | Browser word-guessing game with 6 categories, hints, highscores and sound effects | HTML · CSS · JavaScript |
+| **[Enneagram-Quiz](https://github.com/Lui5380s/Enneagram-Quiz)** · [▶ Try it](https://lui5380s.github.io/Enneagram-Quiz/) | Interactive quiz that finds your Enneagram personality type | HTML · CSS · JavaScript |
+| **[Pokemon_SoulLink](https://github.com/Lui5380s/Pokemon_SoulLink)** | Web app for managing Pokémon Soul Link Nuzlocke runs, with PokéAPI and trading card integration | Python · Flask · SQLite |
+| **[LED_Controller](https://github.com/Lui5380s/LED_Controller)** | Arduino LED system controlled via IR remote, button and ultrasonic sensor, with LCD display | C++ · Arduino |
 
 ## 🏆 Recognition
 
@@ -26,9 +35,10 @@ Our project was selected among the **Top 20** for the [Innovator Prize in Oberfr
 
 ## 💻 Languages & Tools
 
-### 📊 Github Stats
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lui5380s&layout=compact&theme=tokyonight&langs_count=8&v=2)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lui5380s&show_icons=true&theme=tokyonight)
+[![Languages & Tools](https://skillicons.dev/icons?i=python,cpp,js,html,css,flask,fastapi,sqlite,docker,linux,ubuntu,git,arduino,raspberrypi)](https://skillicons.dev)
+
+### 📊 GitHub Stats
+![GitHub Streak](https://streak-stats.demolab.com/?user=Lui5380s&theme=tokyonight&hide_border=true&disable_animations=true)
 
 ---
 
